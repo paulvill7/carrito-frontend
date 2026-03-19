@@ -1,0 +1,12 @@
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f4f9; padding: 20px; display: flex; gap: 20px; }
+.panel { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); width: 50%; }
+h2 { border-bottom: 2px solid #333; padding-bottom: 10px; }
+.producto-card { border: 1px solid #ddd; padding: 15px; margin-bottom: 10px; border-radius: 5px; display: flex; justify-content: space-between; align-items: center; }
+button { background-color: #28a745; color: white; border: none; padding: 8px 15px; border-radius: 4px; cursor: pointer; font-weight: bold; }
+button:hover { background-color: #218838; }
+.btn-comprar { background-color: #007bff; width: 100%; margin-top: 15px; font-size: 16px; padding: 12px; }
+.btn-comprar:hover { background-color: #0056b3; }
+.carrito-item { display: flex; justify-content: space-between; margin-bottom: 8px; font-size: 14px; }
+#mensaje-grafico { display: none; padding: 15px; border-radius: 5px; margin-bottom: 15px; font-weight: bold; text-align: center; }
+.exito { background-color: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+.error { background-color: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boutique - Interfaz de Cliente</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+    
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+
+    <div class="panel">
+        <h2>Catálogo de Productos</h2>
+        <div id="contenedor-productos">
+            <p>Cargando catálogo desde el servidor...</p>
+        </div>
+    </div>
+
+    <div class="panel">
+        <h2>Tu Carrito de Compras</h2>
+        
+        <div id="mensaje-grafico"></div>
+
+        <div id="contenedor-carrito">
+            <p>El carrito está vacío.</p>
+        </div>
+        <h3 style="text-align: right;">Total: $<span id="total-precio">0.00</span></h3>
+        <button class="btn-comprar" onclick="enviarOrden()">Confirmar Compra</button>
+    </div>
+
+</body>
+</html>
